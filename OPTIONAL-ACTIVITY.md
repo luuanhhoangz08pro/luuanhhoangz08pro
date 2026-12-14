@@ -1,8 +1,8 @@
 # Các mục hoạt động tùy chọn
 
-README chính đã có mục GitHub activity với username `luuanhhoangz08pro`. Các đoạn dưới đây là mẫu để tùy chỉnh thống kê và bổ sung contribution snake.
+README chính đã có GitHub activity và Contribution activity với username `luuanhhoangz08pro`. Các đoạn dưới đây là mẫu để tùy chỉnh, không cần chèn thêm lần hai.
 
-Ở lần kiểm tra ngày 15/12/2026, profile/API của `luuanhhoangz08pro` và các thẻ Summary Cards đã trả về dữ liệu. Ảnh snake được tạo bởi workflow trong repository; chỉ bật khối ảnh sau lần chạy thành công.
+Ở lần kiểm tra ngày 15/12/2026, profile/API của `luuanhhoangz08pro` và các thẻ Summary Cards đã trả về dữ liệu. Workflow snake đã chạy thành công, tạo đủ ảnh sáng/tối trên nhánh `profile-snake`; README đã được bật khối ảnh này.
 
 ## 1. Thẻ thống kê
 

@@ -136,6 +136,17 @@ developer:
 
 </div>
 
+## Contribution activity
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luuanhhoangz08pro/luuanhhoangz08pro/profile-snake/github-contribution-grid-snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/luuanhhoangz08pro/luuanhhoangz08pro/profile-snake/github-contribution-grid-snake.svg" alt="Animated snake following my GitHub contributions" />
+  </picture>
+
+</div>
+
 ## Explore my work
 
 <div align="center">

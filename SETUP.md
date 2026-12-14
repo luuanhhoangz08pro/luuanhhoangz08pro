@@ -49,7 +49,7 @@ Script dùng font DejaVu Sans Mono hoặc Consolas nếu có; có thể đặt `
 
 ## Thống kê và contribution snake
 
-Thống kê đã được bật trong README cho tài khoản `luuanhhoangz08pro`. Mẫu tùy chỉnh và hướng dẫn contribution snake nằm trong `OPTIONAL-ACTIVITY.md`. Workflow tại `.github/workflows/snake.yml` chạy khi tệp workflow được thêm hoặc sửa trên nhánh `main`, hằng ngày hoặc theo lệnh chạy thủ công.
+Thống kê và contribution snake đã được bật trong README cho tài khoản `luuanhhoangz08pro`. Workflow snake đã chạy thành công và tạo đủ ảnh trên nhánh `profile-snake`. Mẫu tùy chỉnh nằm trong `OPTIONAL-ACTIVITY.md`. Workflow tại `.github/workflows/snake.yml` chạy khi tệp workflow được thêm hoặc sửa trên nhánh `main`, hằng ngày hoặc theo lệnh chạy thủ công.
 
 README chính không cần workflow để hiển thị banner và chữ chạy. Các ảnh trang trí dùng dịch vụ bên ngoài. Đã xác nhận dịch vụ banner và chữ chạy trả về SVG trong lúc soạn; điều đó không bảo đảm uptime lâu dài.
 
@@ -62,7 +62,7 @@ README chính không cần workflow để hiển thị banner và chữ chạy. 
 - Mục Code in motion dùng editor nền tối, điểm nhấn tím/cyan, số dòng và cú pháp C++ có màu.
 - Bốn ô giới thiệu dùng HTML cơ bản; nội dung tập trung vào các lĩnh vực đã cung cấp.
 - Dùng liên kết tới repository và starred repositories cho khu vực khám phá.
-- Thống kê dùng username hiện tại. Snake chỉ nên được nhúng sau khi workflow tạo ảnh thành công.
+- Thống kê dùng username hiện tại. Snake đã được nhúng sau khi workflow tạo ảnh thành công.
 
 ## Nguồn thành phần
 
