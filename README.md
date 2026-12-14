@@ -1,148 +1,116 @@
-
 <div align="center">
 
-# LƯU ANH HOÀNG
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:5B21B6,50:A21CAF,100:0891B2&amp;height=240&amp;section=header&amp;text=L%C6%AFU%20ANH%20HO%C3%80NG&amp;fontSize=64&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Software%20Development%20%C2%B7%20Game%20Development%20%C2%B7%20Reverse%20Engineering&amp;descSize=18&amp;descAlignY=57&amp;animation=fadeIn" alt="Lưu Anh Hoàng — Software Development, Game Development and Reverse Engineering" />
 
-**Software Developer · Game Development · Reverse Engineering**
+  <a href="https://github.com/hoangvippro2008">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=3000&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=55&amp;lines=Software+Developer;Game+Development+%26+Reverse+Engineering;Curious+about+what+happens+under+the+hood;Learn.+Build.+Analyze.+Improve." />
+      <img width="760" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=3000&amp;pause=1000&amp;color=7C3AED&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=55&amp;lines=Software+Developer;Game+Development+%26+Reverse+Engineering;Curious+about+what+happens+under+the+hood;Learn.+Build.+Analyze.+Improve." alt="Software Developer · Game Development and Reverse Engineering · Learn. Build. Analyze. Improve." />
+    </picture>
+  </a>
 
-*Explore deeply. Engineer precisely. Build continuously.*
+  <p>
+    <a href="https://github.com/hoangvippro2008">
+      <img src="https://img.shields.io/badge/GitHub-hoangvippro2008-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub: hoangvippro2008" />
+    </a>
+    <a href="https://github.com/hoangvippro2008?tab=repositories">
+      <img src="https://img.shields.io/badge/Explore-My_Repositories-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=hoangvippro2008&amp;label=PROFILE+VIEWS&amp;color=0891b2&amp;style=for-the-badge" alt="Profile view counter" />
+  </p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-hoangvippro2008-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hoangvippro2008)
-![Profile Views](https://komarev.com/ghpvc/?username=hoangvippro2008&style=for-the-badge&color=1a1b27&label=PROFILE+VIEWS)
+  <p><strong>K31 University</strong></p>
+
+  <p>
+    <a href="#about-me">About</a>
+    &nbsp; · &nbsp;
+    <a href="#engineering-focus">Engineering Focus</a>
+    &nbsp; · &nbsp;
+    <a href="#explore-my-work">Explore My Work</a>
+  </p>
 
 </div>
 
----
+## About me
 
-## 01 — About Me
+I'm **Lưu Anh Hoàng**, a software developer interested in how software and games work — from the experience on screen to the logic underneath.
 
-I'm **Lưu Anh Hoàng**, a Software Developer with a strong interest in
-software engineering, game development, and reverse engineering.
-
-I enjoy exploring the internal architecture of software, understanding
-how complex systems operate, and transforming technical knowledge
-into practical software solutions.
+I enjoy building things, investigating their behavior, and turning what I learn into better implementations.
 
 ```yaml
-profile:
+developer:
   name: Lưu Anh Hoàng
   education: K31 University
   role: Software Developer
-
   interests:
-    - Software Engineering
+    - Software Development
     - Game Development
     - Reverse Engineering
-    - System Architecture
-    - Software Internals
-
-  mindset: Understand the system. Build better solutions.
+  approach: Understand deeply. Build thoughtfully. Keep improving.
 ```
 
----
-
-## 02 — Engineering Focus
+## Engineering focus
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>Software Development</h3>
+    <td width="50%" valign="top">
+      <h3>01 · Software Development</h3>
+      <p>Turning ideas into useful applications, with an interest in clear architecture, maintainable code, and thoughtful design.</p>
       <p>
-        Building structured, maintainable, and efficient software
-        with an emphasis on architecture and performance.
+        <img src="https://img.shields.io/badge/Architecture-7C3AED?style=flat-square" alt="Architecture" />
+        <img src="https://img.shields.io/badge/Problem_Solving-5B21B6?style=flat-square" alt="Problem solving" />
       </p>
     </td>
-    <td width="33%" valign="top">
-      <h3>Game Development</h3>
+    <td width="50%" valign="top">
+      <h3>02 · Game Development</h3>
+      <p>Exploring gameplay mechanics, game logic, and the systems that turn code into interactive experiences.</p>
       <p>
-        Exploring game architecture, gameplay systems,
-        application logic, and game mechanics.
+        <img src="https://img.shields.io/badge/Gameplay-C026D3?style=flat-square" alt="Gameplay" />
+        <img src="https://img.shields.io/badge/Game_Systems-A21CAF?style=flat-square" alt="Game systems" />
       </p>
     </td>
-    <td width="33%" valign="top">
-      <h3>Reverse Engineering</h3>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · Reverse Engineering</h3>
+      <p>Understanding program behavior, tracing application logic, and exploring how software works internally.</p>
       <p>
-        Studying software behavior, application internals,
-        binary analysis, and system-level mechanisms.
+        <img src="https://img.shields.io/badge/Software_Internals-0891B2?style=flat-square" alt="Software internals" />
+        <img src="https://img.shields.io/badge/Code_Analysis-0E7490?style=flat-square" alt="Code analysis" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Learning by Building</h3>
+      <p>Experimenting with ideas, asking how things work, and improving through hands-on projects and iteration.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Experiment-7C3AED?style=flat-square" alt="Experiment" />
+        <img src="https://img.shields.io/badge/Build_%26_Improve-0891B2?style=flat-square" alt="Build and improve" />
       </p>
     </td>
   </tr>
 </table>
 
----
+<!-- Optional statistics and contribution animation: see OPTIONAL-ACTIVITY.md. -->
 
-## 03 — Areas of Interest
-
-<div align="center">
-
-![Software Engineering](https://img.shields.io/badge/Software_Engineering-1a1b27?style=for-the-badge&logo=visualstudiocode&logoColor=7aa2f7)
-![Game Development](https://img.shields.io/badge/Game_Development-1a1b27?style=for-the-badge&logo=unity&logoColor=7aa2f7)
-![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-1a1b27?style=for-the-badge&logo=codeberg&logoColor=7aa2f7)
-![System Architecture](https://img.shields.io/badge/System_Architecture-1a1b27?style=for-the-badge&logo=linux&logoColor=7aa2f7)
-![Binary Analysis](https://img.shields.io/badge/Binary_Analysis-1a1b27?style=for-the-badge&logo=gnubash&logoColor=7aa2f7)
-
-</div>
-
----
-
-## 04 — GitHub Analytics
+## Explore my work
 
 <div align="center">
 
-<img width="49%" alt="GitHub Statistics" src="https://github-readme-stats.vercel.app/api?username=hoangvippro2008&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
-<img width="49%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoangvippro2008&layout=compact&hide_border=true&theme=tokyonight" />
+  <p>Projects, experiments, and the things I learn along the way.</p>
 
-<img width="75%" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=hoangvippro2008&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/hoangvippro2008?tab=repositories">
+    <img src="https://img.shields.io/badge/View_My_Repositories-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View my repositories on GitHub" />
+  </a>
+  <a href="https://github.com/hoangvippro2008?tab=stars">
+    <img src="https://img.shields.io/badge/What_I'm_Exploring-0891B2?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse my starred repositories" />
+  </a>
 
-</div>
+  <br />
+  <br />
 
----
+  <p><strong>Curiosity in the questions. Care in the code.</strong></p>
+  <sub>Learn · Build · Analyze · Improve</sub>
 
-## 05 — Development Activity
-
-<div align="center">
-
-<img width="100%" alt="GitHub Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=hoangvippro2008&theme=tokyo-night&hide_border=true&area=true" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hoangvippro2008/hoangvippro2008/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hoangvippro2008/hoangvippro2008/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/hoangvippro2008/hoangvippro2008/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
----
-
-## 06 — Engineering Philosophy
-
-```cpp
-class Developer {
-public:
-    void evolve() {
-        while (true) {
-            learn();
-            analyze();
-            design();
-            build();
-            optimize();
-        }
-    }
-};
-```
-
-> Understanding how software works is the foundation of building better software.
-
----
-
-<div align="center">
-
-**ENGINEER · ANALYZE · CREATE · EVOLVE**
-
-<sub>Driven by curiosity. Defined by engineering.</sub>
-
-<br/>
-
-<sub>© Lưu Anh Hoàng</sub>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0891B2,50:A21CAF,100:5B21B6&amp;height=110&amp;section=footer" alt="" />
 
 </div>
