@@ -92,6 +92,16 @@ developer:
 
 <!-- Optional statistics and contribution animation: see OPTIONAL-ACTIVITY.md. -->
 
+## Tech stack
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=java,cpp,cs,py,rust&amp;theme=dark" alt="Java, C++, C#, Python, Rust" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,androidstudio,unity,vscode&amp;theme=dark" alt="ReactJS, Node.js, MongoDB, Android Studio, Unity, VS Code" />
+
+</div>
+
 ## Explore my work
 
 <div align="center">
